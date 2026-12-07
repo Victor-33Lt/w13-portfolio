@@ -31,13 +31,14 @@
 
 ## 결과물 점검 결과
 
-11개 결과물 저장소와 배포 주소를 전수 점검한 결과는 다음과 같습니다.
+11개 결과물 저장소와 배포 주소를 전수 점검하고 미배포 저장소를 보완한 결과는 다음과 같습니다.
 
 - **정상 접속 및 동작 확인 (8개)**: `calculator` (4주차 계산기), `w05-web-inline`, `w05-web-plan`, `w06-apple` (SUM 10 사과게임), `w08-todo` (투두리스트), `w10-weather` (Open-Meteo 날씨·미세먼지 대시보드), `26-w11-mobile-otp` (CyberOTP Studio), `26-w12-password` (비밀번호 보안 실드) 모두 HTTP 200 응답과 실제 화면 동작을 확인하고 1280×800 실행 스크린샷을 `public/screenshots/`에 수록했습니다.
-- **미배포 / 준비 중 처리 (3개)**:
-  - `26-w04-profilecard` (`Victor-33Lt/profilecard`): GitHub Pages가 활성화되어 있지 않아(`404`) `url`을 비워 두고 화면에 `준비 중`으로 표시했습니다.
-  - `26-w06-minesweeper` (`Victor-33Lt/w06-minesweeper`): 기존 PR에 `.git` 저장소 주소가 잘못 적혀 있었고 `gh-pages` 배포가 없어 `url`을 비우고 `준비 중`으로 표시했습니다.
-  - `26-w09-diary` (`Victor-33Lt/w09-diary`): 기존 PR에 예시 URL만 남아 있고 실제 GitHub Pages/Netlify 배포가 연결되어 있지 않아 `url`을 비우고 `준비 중`으로 표시했습니다. (저장소 링크는 모두 유효하게 연결되어 있습니다.)
+- **추가 배포 완료 (2개)**:
+  - `26-w06-minesweeper` (`Victor-33Lt/w06-minesweeper`): 로컬 `dev` 브랜치에 구현된 4단계 난이도 지뢰찾기 코드를 원격 `dev` 및 `gh-pages` 브랜치로 배포하고 스크린샷을 추가했습니다.
+  - `26-w09-diary` (`Victor-33Lt/w09-diary`): Vite 프로덕션 빌드(`dist`)를 `gh-pages` 브랜치로 배포하고 스크린샷을 추가했습니다. (무료 Supabase 프로젝트가 일시정지 상태라 대시보드에서 Restore 필요)
+- **미작성 / 준비 중 (1개)**:
+  - `26-w04-profilecard` (`Victor-33Lt/profilecard`): 저장소에 초기 템플릿(`README.md`, `guide.md`)만 있고 구현 코드가 없어 `url`을 비우고 화면에 `준비 중`으로 표시했습니다.
 
 ## 한 학기 회고
 

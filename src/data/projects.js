@@ -62,11 +62,11 @@ export const projects = [
   {
     week: 7, title: '지뢰찾기', repo: '26-w06-minesweeper',
     tools: ['PRD', 'GitHub Pages'],
-    url: '',
+    url: 'https://victor-33lt.github.io/w06-minesweeper/',
     code: 'https://github.com/Victor-33Lt/w06-minesweeper',
-    summary: 'PRD 기반 설계와 자유 구현 브랜치를 비교하며 제작한 지뢰찾기 게임',
+    summary: '4단계 난이도와 지뢰 카운터·타이머를 갖춘 클래식 지뢰찾기 게임',
     learned: 'PRD 문서로 명확한 규칙을 먼저 정의하고 Plan → Agent 순으로 구현할 때 완성도와 일관성이 크게 높아짐을 배웠습니다.',
-    image: '',
+    image: 'w06-minesweeper.png',
   },
   {
     week: 8, title: '투두리스트', repo: '26-w08-todo',
@@ -80,11 +80,11 @@ export const projects = [
   {
     week: 9, title: '감정 일기', repo: '26-w09-diary',
     tools: ['React', 'Supabase', 'Netlify'],
-    url: '',
+    url: 'https://victor-33lt.github.io/w09-diary/',
     code: 'https://github.com/Victor-33Lt/w09-diary',
     summary: 'React와 Supabase DB를 연동해 기기 간 실시간 동기화를 지원하는 감정 일기',
     learned: 'localStorage와 클라우드 DB의 차이를 이해하고, .env 환경변수를 Git에 노출하지 않도록 관리하는 보안 원칙을 배웠습니다.',
-    image: '',
+    image: 'w09-diary.png',
   },
   {
     week: 10, title: '날씨·미세먼지 대시보드', repo: '26-w10-weather',
