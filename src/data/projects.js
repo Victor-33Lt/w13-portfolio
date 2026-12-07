@@ -26,11 +26,11 @@ export const projects = [
   {
     week: 4, title: '반응형 프로필 카드', repo: '26-w04-profilecard',
     tools: ['Gemini', 'GitHub Pages'],
-    url: '',
+    url: 'https://victor-33lt.github.io/profilecard/',
     code: 'https://github.com/Victor-33Lt/profilecard',
-    summary: '화면 크기에 맞춰 레이아웃이 달라지는 자기소개 반응형 프로필 카드',
-    learned: '시맨틱 HTML 구조와 CSS 미디어 쿼리를 활용한 기본 반응형 카드 레이아웃 구성 원리를 배웠습니다.',
-    image: '',
+    summary: '원형 아바타, 링크 허브 버튼, 라이트·다크 테마 토글을 갖춘 반응형 프로필 카드',
+    learned: '시맨틱 HTML 구조와 CSS 미디어 쿼리·color-scheme을 활용한 반응형 프로필 카드 구성 원리를 배웠습니다.',
+    image: 'w04-profilecard.png',
   },
   {
     week: 5, title: '보안회사 웹사이트 (인라인 생성)', repo: '26-w05-web-inline',
